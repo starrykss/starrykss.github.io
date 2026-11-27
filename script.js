@@ -1,4 +1,4 @@
-import { techStackItems, toolingItems, certificateItems, courseItems } from './data.js?v=20261110-2';
+import { techStackItems, toolingItems, certificateItems, courseItems } from './data.js?v=20261127-1';
 import { translations } from './i18n.js?v=20261110-3';
 
 const typedText = document.getElementById('typed-text');
@@ -239,10 +239,28 @@ function buildCourses(lang, emptyMessage) {
   });
 
   elements.courseGrid.innerHTML = sortedCourseItems
-    .map(
-      (item) =>
-        `<li class="course-list-item"><a class="course-item" href="${item.url}" target="_blank" rel="noreferrer">${item.completedDate ? `<span class="course-completed-date"><span class="course-completed-date-icon">${calendarIcon}</span><span>${item.completedDate}</span></span>` : '<span></span>'}<div class="course-content"><div class="course-provider">${item.provider}</div><h3 class="course-title">${item.title[lang]}</h3><p class="muted">${getCourseDescription(item)}</p></div><span class="course-period">${item.period}</span></a></li>`,
-    )
+    .map((item) => {
+      const techIcons = item.technologies
+        .map((tech) => {
+          const name = escapeHtml(tech.name);
+          return `<span class="course-tech-icon" role="img" aria-label="${name}" title="${name}">${getTechIconMarkup(tech)}</span>`;
+        })
+        .join('');
+
+      return `
+        <li class="course-list-item">
+          <a class="course-item" href="${item.url}" target="_blank" rel="noreferrer">
+            ${item.completedDate ? `<span class="course-completed-date"><span class="course-completed-date-icon">${calendarIcon}</span><span>${item.completedDate}</span></span>` : '<span></span>'}
+            <div class="course-content">
+              <div class="course-provider">${item.provider}</div>
+              <h3 class="course-title">${item.title[lang]}</h3>
+              <p class="muted">${getCourseDescription(item)}</p>
+              ${techIcons ? `<div class="course-tech-icons">${techIcons}</div>` : ''}
+            </div>
+            <span class="course-period">${item.period}</span>
+          </a>
+        </li>`;
+    })
     .join('');
 }
 

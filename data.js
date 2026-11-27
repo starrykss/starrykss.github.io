@@ -29,7 +29,8 @@ export const techStackItems = [
   { name: 'GitHub', proficiency: 80, isMain: false, iconUrl: techIcon('github') },
   { name: 'Azure', proficiency: 80, isMain: false, iconUrl: techIcon('azure') },
   { name: 'GCP', proficiency: 80, isMain: false, sortAfter: 'Azure', iconUrl: techIcon('googlecloud') },
-  { name: 'Codex', proficiency: 80, isMain: false, iconUrl: techIcon('openai') },
+  { name: 'Codex', proficiency: 100, isMain: false, iconUrl: techIcon('openai') },
+  { name: 'Claude', proficiency: 100, isMain: false, iconUrl: techIcon('claude') },
   { name: 'Figma', proficiency: 80, isMain: false, iconUrl: techIcon('figma') },
   { name: 'Visual Studio Code', proficiency: 90, isMain: false, iconUrl: techIcon('vscode') },
   { name: 'Slack', proficiency: 90, isMain: false, iconUrl: techIcon('slack') },
@@ -47,6 +48,7 @@ export const toolingItems = [
   'Azure',
   'GCP',
   'Codex',
+  'Claude',
   'Figma',
 ].map((name) => ({
   ...techStackItems.find((item) => item.name === name),
@@ -221,7 +223,29 @@ export const certificateItems = [
   },
 ];
 
+const courseTechItems = [
+  ...techStackItems,
+  { name: 'Sass', iconUrl: techIcon('sass') },
+];
+
 export const courseItems = [
+  {
+    title: {
+      ko: 'CSS - The Complete Guide (incl. Flexbox, Grid & Sass)',
+      en: 'CSS - The Complete Guide (incl. Flexbox, Grid & Sass)',
+      de: 'CSS - The Complete Guide (incl. Flexbox, Grid & Sass)',
+    },
+    provider: 'Udemy',
+    period: '2026.09.08 - 2026.11.12',
+    completedDate: '2026.11.12',
+    technologies: ['CSS3', 'Sass'],
+    description: {
+      ko: '약 22.5시간 동안 CSS 선택자와 박스 모델, Flexbox와 Grid를 활용한 레이아웃, 미디어 쿼리, 애니메이션, Sass를 배웠습니다. 가상의 웹 호스팅 사이트를 만들며 반응형 디자인을 실습했습니다.',
+      en: 'An approximately 22.5-hour course on CSS selectors, the box model, Flexbox and Grid layouts, media queries, animations, and Sass. The course project was a responsive website for a fictional web hosting company.',
+      de: 'Ein Kurs von rund 22,5 Stunden zu CSS-Selektoren, dem Boxmodell, Layouts mit Flexbox und Grid, Media Queries, Animationen und Sass. Das Praxisprojekt war eine responsive Website für einen fiktiven Webhosting-Anbieter.',
+    },
+    url: 'https://www.udemy.com/certificate/UC-2d2eb3b5-c1e2-4cd6-8fc1-906fea76d4e0/',
+  },
   {
     title: {
       ko: 'CEFR 기준 종합 독일어 강의 (A1)',
@@ -247,6 +271,7 @@ export const courseItems = [
     provider: 'Udemy',
     period: '2024.08.27 - 2024.11.20',
     completedDate: '2024.11.20',
+    technologies: ['React.js', 'Next.js', 'TypeScript', 'Redux', 'Styled Components'],
     description: {
       ko: '약 95시간 동안 React.js, Redux, Next.js, TypeScript, Styled Components로 프로젝트 27개를 만들었습니다.',
       en: 'A 95-hour bootcamp covering React.js, Redux, Next.js, TypeScript, and Styled Components through 27 projects.',
@@ -263,6 +288,7 @@ export const courseItems = [
     provider: 'Udemy',
     period: '2024.05.01 - 2024.08.25',
     completedDate: '2024.08.25',
+    technologies: ['React.js', 'Next.js', 'Redux'],
     description: {
       ko: '약 69시간 동안 React.js, Redux, Next.js를 배우고 작은 프로젝트를 만들며 실습했습니다.',
       en: 'A 69-hour course focused on React.js, Redux, and Next.js with multiple mini projects.',
@@ -279,6 +305,7 @@ export const courseItems = [
     provider: 'Udemy',
     period: '2023.10.24 - 2024.01.15',
     completedDate: '2024.01.15',
+    technologies: ['HTML5', 'CSS3', 'JavaScript', 'React.js', 'Node.js'],
     description: {
       ko: '약 62시간 동안 React.js, Node.js 등 프론트엔드와 백엔드 기술을 배우고 작은 프로젝트로 실습했습니다.',
       en: 'A 62-hour bootcamp covering frontend and backend technologies such as React.js and Node.js with mini projects.',
@@ -295,6 +322,7 @@ export const courseItems = [
     provider: 'Udemy',
     period: '2025.02.01 - 2026.01.21',
     completedDate: '2026.01.21',
+    technologies: ['React Native'],
     description: {
       ko: '약 29시간 동안 React Native로 여러 플랫폼에서 동작하는 앱을 만드는 법을 배웠습니다. 화면 구성과 상태 관리, 네이티브 기능 연동도 함께 익혔습니다.',
       en: 'A 29-hour course focused on cross-platform mobile app development with React Native, including UI composition, state management, and native integration.',
@@ -311,6 +339,7 @@ export const courseItems = [
     provider: 'Udemy',
     period: '2026.01.11 - 2026.03.23',
     completedDate: '2026.03.23',
+    technologies: ['Flutter', 'Dart'],
     description: {
       ko: '약 30시간 동안 Flutter와 Dart로 여러 플랫폼에서 동작하는 앱의 구조를 배웠습니다. 위젯으로 화면을 만들고 상태를 관리하는 방법, 앱이 실행되는 과정도 익혔습니다.',
       en: 'A 30-hour course covering Flutter and Dart for multi-platform app structure, widget-based UI design, state management, and application flow.',
@@ -327,6 +356,7 @@ export const courseItems = [
     provider: 'Udemy',
     period: '2026.03.28 - 2026.05.19',
     completedDate: '2026.05.19',
+    technologies: ['TypeScript', 'React.js', 'Node.js'],
     description: {
       ko: '약 23시간 동안 TypeScript의 기본 문법과 고급 타입, 제네릭, 인터페이스, 클래스, 모듈, 컴파일 설정을 배웠습니다. React와 Node.js 프로젝트에 타입을 적용하는 방법도 익혔습니다.',
       en: 'A 23-hour course covering TypeScript fundamentals, advanced types, generics, interfaces, classes, modules, and compiler configuration while applying type-safe JavaScript development with React and Node.js.',
@@ -343,6 +373,7 @@ export const courseItems = [
     provider: 'Udemy',
     period: '2026.05.23 - 2026.06.14',
     completedDate: '2026.06.14',
+    technologies: ['Flutter', 'Dart'],
     description: {
       ko: '약 18시간 동안 Flutter와 Dart로 웹·모바일 앱을 만드는 방법을 배웠습니다. 프로젝트 구조, 위젯을 이용한 화면 구성, Firebase 연동, 애니메이션, Provider·BLoC·GetX를 이용한 상태 관리를 익혔습니다.',
       en: 'An approximately 18-hour Udemy course covering Flutter and Dart app development, including project structure, widget-based UI, Firebase integration, animations, Provider/BLoC/GetX state management, and web/mobile app workflows.',
@@ -359,6 +390,7 @@ export const courseItems = [
     provider: 'Udemy',
     period: '2026.06.18 - 2026.09.06',
     completedDate: '2026.09.06',
+    technologies: ['Flutter', 'Dart'],
     description: {
       ko: '약 29시간 동안 Dart 문법과 객체지향 프로그래밍, 비동기 처리를 공부했습니다. Flutter 위젯, Provider 상태 관리, 애니메이션, API·Firebase 연동, 사용자 인증도 배웠습니다.',
       en: 'An approximately 29-hour course covering Dart syntax, OOP, and asynchronous programming, plus Flutter widget-based UI, Provider state management, animations, API and Firebase integration, and user authentication.',
@@ -375,6 +407,7 @@ export const courseItems = [
     provider: 'Microsoft Korea',
     period: '2023.04.03 - 2023.09.19',
     completedDate: '2023.09.19',
+    technologies: ['Python', 'Azure'],
     description: {
       ko: 'AI와 데이터 관련 기술을 배우고 프로젝트에 적용했습니다.',
       en: 'A training program focused on AI, digital, and data projects to build practical skills and AI foundations.',
@@ -391,6 +424,7 @@ export const courseItems = [
     provider: 'Comento',
     period: '2022.05.08 - 2022.06.05',
     completedDate: '2022.06.05',
+    technologies: ['GCP'],
     description: {
       ko: '약 5주 동안 현업 개발자의 멘토링을 받으며 Google Dialogflow로 챗봇을 기획하고 설계·구현했습니다.',
       en: 'A 5-week training focused on planning, designing, and building a chatbot service with Google Dialogflow.',
@@ -407,6 +441,7 @@ export const courseItems = [
     provider: 'Naver Boost Foundation',
     period: '2021.07.15 - 2021.09.01',
     completedDate: '2021.09.01',
+    technologies: ['Python'],
     description: {
       ko: '네이버 부스트코스에서 Python for Everyone 강의와 현업 개발자의 실시간 강의를 들었습니다. 팀 과제를 진행하며 코치에게 피드백을 받았습니다.',
       en: 'An on-tact bootcamp by Naver Boostcourse combining Python for Everyone lectures, team missions, coaching feedback, and live developer sessions.',
@@ -414,4 +449,9 @@ export const courseItems = [
     },
     url: 'https://www.boostcourse.org/study-py4e-1st/intro',
   },
-];
+].map((item) => ({
+  ...item,
+  technologies: (item.technologies ?? [])
+    .map((name) => courseTechItems.find((tech) => tech.name === name))
+    .filter(Boolean),
+}));

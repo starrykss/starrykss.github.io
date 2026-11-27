@@ -975,7 +975,8 @@ html[data-theme='dark'] .github-activity {
   line-height: 1.4;
 }
 
-.tooling-badge-icon {
+.tooling-badge-icon,
+.course-tech-icon {
   display: inline-flex;
   flex: 0 0 26px;
   align-items: center;
@@ -986,7 +987,8 @@ html[data-theme='dark'] .github-activity {
   background: #fff;
 }
 
-.tooling-badge-icon .tech-icon-image {
+.tooling-badge-icon .tech-icon-image,
+.course-tech-icon .tech-icon-image {
   width: 18px;
   height: 18px;
 }
@@ -1538,6 +1540,12 @@ html[data-theme='dark'] .certificate-image-dark { display: block; }
 .course-content .muted {
   margin: 2px 0 0;
   line-height: 1.65;
+}
+
+.course-tech-icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
 }
 
 .course-provider {
