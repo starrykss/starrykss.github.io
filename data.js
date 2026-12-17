@@ -58,6 +58,17 @@ export const toolingItems = [
 export const certificateItems = [
   {
     title: {
+      ko: 'Introduction to Generative AI',
+      en: 'Introduction to Generative AI',
+      de: 'Introduction to Generative AI',
+    },
+    issuer: 'Google',
+    issueDate: '2026.12.17',
+    image: './assets/images/certificate/google-intro-generative-ai.png',
+    url: 'https://www.skills.google/public_profiles/6a402f1d-fc06-42ef-b9ca-705b4328ec1f/badges/30399712',
+  },
+  {
+    title: {
       ko: 'OpenAI AI Foundations',
       en: 'OpenAI AI Foundations',
       de: 'OpenAI AI Foundations',
