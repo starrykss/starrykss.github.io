@@ -58,9 +58,9 @@ export const toolingItems = [
 export const certificateItems = [
   {
     title: {
-      ko: 'Claude Academy: AI Fluency: Framework and foundations',
-      en: 'Claude Academy: AI Fluency: Framework and foundations',
-      de: 'Claude Academy: AI Fluency: Framework and foundations',
+      ko: 'AI Fluency: Framework and foundations',
+      en: 'AI Fluency: Framework and foundations',
+      de: 'AI Fluency: Framework and foundations',
     },
     issuer: 'Anthropic',
     issueDate: '2026.12.17',
