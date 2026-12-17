@@ -62,7 +62,7 @@ export const certificateItems = [
       en: 'Artificial Intelligence Fundamentals',
       de: 'Artificial Intelligence Fundamentals',
     },
-    issuer: 'IBM SkillsBuild',
+    issuer: 'IBM',
     issueDate: '2026.12.17',
     image: './assets/images/certificate/ibm-ai-fundamentals.png',
     url: 'https://www.credly.com/badges/08b44e22-cd86-4d38-ada8-a074f7c08cb0/public_url',
