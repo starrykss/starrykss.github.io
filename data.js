@@ -58,6 +58,17 @@ export const toolingItems = [
 export const certificateItems = [
   {
     title: {
+      ko: 'OpenAI AI Foundations',
+      en: 'OpenAI AI Foundations',
+      de: 'OpenAI AI Foundations',
+    },
+    issuer: 'OpenAI Academy',
+    issueDate: '2026.12.17',
+    image: './assets/images/certificate/openai-ai-foundations.png',
+    url: 'https://oaiacademy.credential.net/66049d69-9507-4586-9106-0b0d48c3cd0c#acc.dVMTkzXN',
+  },
+  {
+    title: {
       ko: '빅데이터분석기사',
       en: 'Big Data Analysis Expert',
       de: 'Big Data Analysis Expert',

@@ -1,4 +1,4 @@
-import { techStackItems, toolingItems, certificateItems, courseItems } from './data.js?v=20261127-1';
+import { techStackItems, toolingItems, certificateItems, courseItems } from './data.js?v=20261217-1';
 import { translations } from './i18n.js?v=20261110-3';
 
 const typedText = document.getElementById('typed-text');
