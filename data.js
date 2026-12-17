@@ -58,6 +58,17 @@ export const toolingItems = [
 export const certificateItems = [
   {
     title: {
+      ko: 'Artificial Intelligence Fundamentals',
+      en: 'Artificial Intelligence Fundamentals',
+      de: 'Artificial Intelligence Fundamentals',
+    },
+    issuer: 'IBM SkillsBuild',
+    issueDate: '2026.12.17',
+    image: './assets/images/certificate/ibm-ai-fundamentals.png',
+    url: 'https://www.credly.com/badges/08b44e22-cd86-4d38-ada8-a074f7c08cb0/public_url',
+  },
+  {
+    title: {
       ko: 'AI Fluency: Framework and foundations',
       en: 'AI Fluency: Framework and foundations',
       de: 'AI Fluency: Framework and foundations',
