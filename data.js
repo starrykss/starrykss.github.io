@@ -58,6 +58,17 @@ export const toolingItems = [
 export const certificateItems = [
   {
     title: {
+      ko: 'Claude Academy: AI Fluency: Framework and foundations',
+      en: 'Claude Academy: AI Fluency: Framework and foundations',
+      de: 'Claude Academy: AI Fluency: Framework and foundations',
+    },
+    issuer: 'Anthropic',
+    issueDate: '2026.12.17',
+    image: techIcon('claude'),
+    url: 'https://academy.claude.com/verify/0a2cc9e745a086c280c43549995cddbc',
+  },
+  {
+    title: {
       ko: 'Introduction to Generative AI',
       en: 'Introduction to Generative AI',
       de: 'Introduction to Generative AI',
