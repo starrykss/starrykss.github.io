@@ -62,7 +62,7 @@ export const certificateItems = [
       en: 'Introduction to Generative AI',
       de: 'Introduction to Generative AI',
     },
-    issuer: 'Google',
+    issuer: 'Google Cloud',
     issueDate: '2026.12.17',
     image: techIcon('googlecloud'),
     url: 'https://www.skills.google/public_profiles/6a402f1d-fc06-42ef-b9ca-705b4328ec1f/badges/30399712',
